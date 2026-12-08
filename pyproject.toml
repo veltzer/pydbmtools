@@ -7,41 +7,41 @@ name = "pydbmtools"
 version = "0.0.3"
 requires-python = ">=3.14"
 authors = [
-	{ name = "Mark Veltzer", email = "mark.veltzer@gmail.com" }
+	{ name = "Mark Veltzer", email = "mark.veltzer@gmail.com" },
 ]
 maintainers = [
-	{ name = "Mark Veltzer", email = "mark.veltzer@gmail.com" }
+	{ name = "Mark Veltzer", email = "mark.veltzer@gmail.com" },
 ]
 description = "Tools for handling .dbm files"
 readme = "README.md"
 license = "MIT"
-keywords=[
-    "dbm",
-    "ndbm",
-    "shelve",
+keywords = [
+	"dbm",
+	"ndbm",
+	"shelve",
 ]
 classifiers = [
-    "Development Status :: 4 - Beta",
-    "Environment :: Console",
-    "Operating System :: OS Independent",
-    "Programming Language :: Python",
-    "Programming Language :: Python :: 3",
-    "Programming Language :: Python :: 3 :: Only",
-    "Programming Language :: Python :: 3.14",
-    "Topic :: Utilities",
-    "License :: OSI Approved :: MIT License",
+	"Development Status :: 4 - Beta",
+	"Environment :: Console",
+	"Operating System :: OS Independent",
+	"Programming Language :: Python",
+	"Programming Language :: Python :: 3",
+	"Programming Language :: Python :: 3 :: Only",
+	"Programming Language :: Python :: 3.14",
+	"Topic :: Utilities",
+	"License :: OSI Approved :: MIT License",
 ]
 dependencies = [
-    "pytconf",
-    "pylogconf",
+	"pytconf",
+	"pylogconf",
 ]
 
 [dependency-groups]
 dev = [
-    "pyrefly",
-    "pytest",
-    "ruff",
-    "sphinx",
+	"pyrefly",
+	"pytest",
+	"ruff",
+	"sphinx",
 ]
 
 [project.urls]
@@ -67,18 +67,18 @@ packages = ["src/pydbmtools"]
 
 [tool.hatch.build.targets.sdist]
 include = [
-    "src/pydbmtools/",
-    "README.md",
-    "LICENSE",
-    "pyproject.toml"
+	"src/pydbmtools/",
+	"README.md",
+	"LICENSE",
+	"pyproject.toml",
 ]
 exclude = [
-    ".gitignore",
-    ".github/",
-    "tests/",
-    "docs/",
-    "config/",
-    "*.md",
+	".gitignore",
+	".github/",
+	"tests/",
+	"docs/",
+	"config/",
+	"*.md",
 ]
 
 [tool.pyrefly]
@@ -88,8 +88,8 @@ exclude = [
 min-severity = "warn"
 python-version = "3.14"
 search-path = [
-    "src",
-    ".",
+	"src",
+	".",
 ]
 
 [tool.pyrefly.errors]
